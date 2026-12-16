@@ -10,8 +10,6 @@ currently: learning & creating
 interests: coding, creativity & coffee
 ```
 
-### 🐻‍❄️ A little about my journey
-
 - 🌱 Always learning something new
 - 🚀 Exploring the world of code
 - 🧸 Making little things with love
